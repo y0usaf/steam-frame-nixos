@@ -57,21 +57,21 @@ let
         lm_sensors
         lsof
         xwayland
-        xorg.libX11
-        xorg.libxcb
-        xorg.libXdamage
-        xorg.libXfixes
-        xorg.libXcomposite
-        xorg.libXrender
-        xorg.libXext
-        xorg.libXxf86vm
-        xorg.libXres
-        xorg.libXmu
-        xorg.libXcursor
-        xorg.libXi
-        xorg.xhost
-        xorg.xrdb
-        xorg.xset
+        libx11
+        libxcb
+        libxdamage
+        libxfixes
+        libxcomposite
+        libxrender
+        libxext
+        libxxf86vm
+        libxres
+        libxmu
+        libxcursor
+        libxi
+        xhost
+        xrdb
+        xset
         (v4l-utils.override { withGUI = false; })
         mangohud
         xdg-utils
@@ -114,15 +114,15 @@ let
         openssl
         libva
         libvdpau
-        xorg.libICE
-        xorg.libSM
-        xorg.libXtst
-        xorg.libXinerama
-        xorg.libXrandr
-        xorg.xcbutilwm
-        xorg.xcbutilimage
-        xorg.xcbutilkeysyms
-        xorg.xcbutilrenderutil
+        libice
+        libsm
+        libxtst
+        libxinerama
+        libxrandr
+        libxcb-wm
+        libxcb-image
+        libxcb-keysyms
+        libxcb-render-util
         libxshmfence
         libgpiod
         (libdisplay-info.overrideAttrs {
