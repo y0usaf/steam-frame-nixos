@@ -93,6 +93,7 @@ let
         fontconfig
         freetype
         gtk3
+        (gtk2.overrideAttrs (o: { configureFlags = o.configureFlags ++ [ "--disable-introspection" ]; }))
         gdk-pixbuf
         glib
         glew
@@ -272,6 +273,8 @@ let
   ];
 in
 {
+  nixpkgs.config.problems.handlers."gtk+".broken = "ignore";
+
   imports = [
     {
       options.frame.session.fhsPackages = lib.mkOption {
