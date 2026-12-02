@@ -43,13 +43,13 @@
 }:
 stdenv.mkDerivation {
   pname = "deckard-mesa";
-  version = "26.3.0-devel+gite07916b4";
+  version = "27.0.0-devel+git4e819fca";
 
   src = fetchFromGitHub {
     owner = "evlaV";
     repo = "deckard-mesa";
-    rev = "e07916b45ff2681b29c9af125203ea82a923d58b";
-    hash = "sha256-GBQTV3mV/BxviMicVbLsMt+SM4cp5GEe3BQHUXD8xFU=";
+    rev = "4e819fcaa252b5de6d726d714fe49602a6001f6a";
+    hash = "sha256-++Ar1x7U8DMZBMhSjk9FOKGSDmxo80HblorjVvklUtw=";
   };
 
   perfettoSdk = fetchurl {
@@ -88,7 +88,7 @@ stdenv.mkDerivation {
     "-Dandroid-libperfetto=disabled"
     "-Dgallium-va=disabled"
     "-Dgallium-mediafoundation=disabled"
-    "-Dtu-build-id=75d098cb335991907a47f0b82a3a763f4fa714fb"
+    "-Dtu-build-id=e330befd62dac7af57041ffa95ba447765cb22ee"
     "-Dc_args=-march=armv8.2-a"
     "-Dcpp_args=-march=armv8.2-a"
   ];

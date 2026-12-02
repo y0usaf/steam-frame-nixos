@@ -169,8 +169,8 @@ in
       };
 
   charger =
-    valvePackage "deckard-charger" "deckard-charger-20260928.1-6-aarch64.pkg.tar.zst"
-      "sha256-uP+C1cYqVczi4W+rYFnNG7XubXPdY8UWhhbUY+VK9AE=";
+    valvePackage "deckard-charger" "deckard-charger-20261026.1-1-aarch64.pkg.tar.zst"
+      "sha256-XP1e8DpVgmNkZRS+5NygEZ2lrj4o3EYMO47v1ntFIMA=";
   ledControl =
     valvePackage "deckard-led-control" "deckard-led-control-20260909.1-4-aarch64.pkg.tar.zst"
       "sha256-VLiidEGQDZuQ3pAePCbhbVm12Nl6lN15WWis0vHz8Nk=";
@@ -178,11 +178,11 @@ in
     valvePackage "deckard-power-monitor" "deckard-power-monitor-20260915.1-4-aarch64.pkg.tar.zst"
       "sha256-n1hkm2FI4Ao1Wt4jtrk1AGdaGO61xmuFh7I6l0rxN0Q=";
 
-  fanControl = valveTreeFrom "deckard-fan-control" "20261015.1" (
-    evlaV "deckard-fan-control" "20261015.1" "sha256-9tQypf7qzmGlMiLugtGrXVmVyR5IDWbTHfQ0uyA23h0="
+  fanControl = valveTreeFrom "deckard-fan-control" "20261110.1" (
+    evlaV "deckard-fan-control" "20261110.1" "sha256-c7b6TxMRT+sUM9ZgTr8CZoBytJuF/AfyT9HeU+gayCA="
   );
-  audioConfig = valveTreeFrom "deckard-audio-config" "20261016.1" (
-    evlaV "deckard-audio-config" "20261016.1" "sha256-xjUGJziyHZLmNNyV45BT9YqNgbn3chdSzyO3VJgEiEY="
+  audioConfig = valveTreeFrom "deckard-audio-config" "20261027.2" (
+    evlaV "deckard-audio-config" "20261027.2" "sha256-NwZf9oYVO8I5B6J8km9RRDnz5kak2xgyic6hrWAH5Qs="
   );
 
   splctl = stdenv.mkDerivation {
@@ -258,17 +258,17 @@ in
   };
 
   steamvr =
-    valveTree "deckard-steamvr" "r25765468"
-      "deckard-steamvr-rel-r25765468+24cb4748-1-aarch64.pkg.tar.zst"
-      "sha256-fkPH5uavys4sG0SnCxOIzxklcvmqNUR1nFoWXx2Yxpg=";
+    valveTree "deckard-steamvr" "r26931722"
+      "deckard-steamvr-rel-r26931722+6968e2a5-1-aarch64.pkg.tar.zst"
+      "sha256-5z45O3sAhocbwUnuBGQzmJqYve3TP1y7TqQIXCmNmnU=";
   steamClient =
-    valveTree "deckard-steam" "r1792099137"
-      "deckard-steam-rel-r1792099137+f85bf676-1-aarch64.pkg.tar.zst"
-      "sha256-+oEMAJ6PJ8xih8zmNB6BDOTPDDlcrncJOWEPUZsT0r4=";
+    valveTree "deckard-steam" "r1794536281"
+      "deckard-steam-rel-r1794536281+f85bf676-1-aarch64.pkg.tar.zst"
+      "sha256-0WbRheDWtmgjGDOFFf9V6t6ikaNyfMVd4oUtm3r4/dc=";
   vulkanLayers =
-    valveTree "deckard-vulkan-layers" "20261023.1-4"
-      "deckard-vulkan-layers-linux-aarch64-20261023.1-4-aarch64.pkg.tar.zst"
-      "sha256-wW2h/jwT0JQojc+pNBa0+GyLJ421ecMzFZhyzExSf6M=";
+    valveTree "deckard-vulkan-layers" "20261107.1-1"
+      "deckard-vulkan-layers-linux-aarch64-20261107.1-1-aarch64.pkg.tar.zst"
+      "sha256-ke3lTEJoKgRPNqBS4a0yd7halcQo5HhwUxz/sLo/s/U=";
   fpga =
     valveTree "deckard-fpga" "20260612.1-3" "deckard-fpga-20260612.1-3-aarch64.pkg.tar.zst"
       "sha256-WJz6dxbrqLUQthWAKfVOlo4LxTDbWmoYZTsHdq94iho=";
@@ -276,14 +276,14 @@ in
     valveTree "deckard-eeprom" "20260121.1-6" "deckard-eeprom-20260121.1-6-aarch64.pkg.tar.zst"
       "sha256-Y29yRs72IBfbiqN96Mq7nOYh9VJz+je3DqTRiKBZlRg=";
   hwSupportTree =
-    valveTree "deckard-hw-support-tree" "20261019.1-1"
-      "deckard-hw-support-20261019.1-1-aarch64.pkg.tar.zst"
-      "sha256-weMUM9t5ii1uaCRDNm0uAYqfa/W3227J8jNKzNoYR10=";
+    valveTree "deckard-hw-support-tree" "20261117.1-1"
+      "deckard-hw-support-20261117.1-1-aarch64.pkg.tar.zst"
+      "sha256-q9FGkRLzpY6N6z8CxM5RBtNVMn5kC5Jfj5ntyUV/Q4I=";
 
   hwSupport = stdenv.mkDerivation {
     pname = "deckard-hw-support";
-    version = "20261019.1-1";
-    src = fetchPkg "deckard-hw-support-20261019.1-1-aarch64.pkg.tar.zst" "sha256-weMUM9t5ii1uaCRDNm0uAYqfa/W3227J8jNKzNoYR10=";
+    version = "20261117.1-1";
+    src = fetchPkg "deckard-hw-support-20261117.1-1-aarch64.pkg.tar.zst" "sha256-q9FGkRLzpY6N6z8CxM5RBtNVMn5kC5Jfj5ntyUV/Q4I=";
     nativeBuildInputs = [ zstd ];
     unpackPhase = "tar --zstd -xf $src";
     installPhase = ''
@@ -295,11 +295,11 @@ in
   };
 
   fexGuestRoot =
-    runCommand "deckard-fex-guest-root-26.3.0-devel+gite07916b4"
+    runCommand "deckard-fex-guest-root-27.0.0-devel+git4e819fca"
       {
         srcs = [
           (fetchPkg "deckard-mesa-linux-deps-x86_64-20260820-4-aarch64.pkg.tar.zst" "sha256-kcoQ7YHjPcOAHnlVBpSGKOWkgjO+qrkRtPMERsc2hGc=")
-          (fetchPkg "deckard-mesa-linux-x86_64-26.3.0_devel+gite07916b4-5-aarch64.pkg.tar.zst" "sha256-c1jFr5KjtBC2vqSgZ07Biu/CsnfTq9zVUNge/r3Xq2A=")
+          (fetchPkg "deckard-mesa-linux-x86_64-27.0.0_devel+git4e819fca-2-aarch64.pkg.tar.zst" "sha256-a4CNmtu+tP14HH6szD0Kilhjshd3p/V/pqOW+CEsH7M=")
           (fetchPkg "deckard-gamescope-layer-x86_64-3.16.30-4-aarch64.pkg.tar.zst" "sha256-OS+Q9M02UumSWBa81L0kPOmZi480jeVV4EyGlHt7x4Y=")
         ];
         nativeBuildInputs = [ zstd ];

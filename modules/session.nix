@@ -93,7 +93,6 @@ let
         fontconfig
         freetype
         gtk3
-        gtk2
         gdk-pixbuf
         glib
         glew

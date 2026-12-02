@@ -35,7 +35,7 @@ After that, `tools/deploy.sh FLAKE#nixosConfigurations.NAME` builds and switches
 
 ## Depends on
 
-Valve's SteamOS 0.5.x sources (kernel 6.18, Mesa fork, steamos-manager, powerbuttond) and Valve binaries with no published source (SteamVR, Steam, FPGA image, hardware tools), all fetched and pinned by hash.
+Valve's SteamOS 0.5.x sources (kernel 7.2, Mesa fork, steamos-manager, powerbuttond) and Valve binaries with no published source (SteamVR, Steam, FPGA image, hardware tools), all fetched and pinned by hash.
 
 ## License
 

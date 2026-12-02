@@ -69,7 +69,6 @@ in
     hardware.firmwareCompression = "none";
     boot.initrd.extraFirmwarePaths = [ "qcom/sm8650/qupv3fw.elf" ];
 
-    boot.initrd.systemd.enable = true;
     boot.initrd.includeDefaultModules = false;
     boot.initrd.availableKernelModules = lib.mkForce [ ];
     boot.initrd.kernelModules = lib.mkForce [ ];
@@ -157,9 +156,9 @@ in
     services.avahi = {
       enable = true;
       nssmdns4 = true;
-      publish = {
-        enable = true;
-        addresses = true;
+      settings.publish = {
+        disable-publishing = false;
+        publish-addresses = true;
       };
     };
 

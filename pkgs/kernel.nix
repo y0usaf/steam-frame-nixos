@@ -2,9 +2,9 @@
   pkgs,
 }:
 let
-  rev = "733a4be78129d1a9481d22c0a6ace630adacc1da";
+  rev = "72c2485b7cd2caeeeb439d4c71d29d0353e260c1";
   short = builtins.substring 0 12 rev;
-  version = "6.18.0";
+  version = "7.2.0";
   localVersion = "-g" + short;
   cross = pkgs.pkgsCross.aarch64-multiplatform;
 
@@ -15,7 +15,7 @@ let
     src = cross.fetchzip {
       name = "deckard-linux-" + short;
       url = "https://codeload.github.com/evlaV/deckard-linux/tar.gz/" + rev;
-      hash = "sha256-KmqUYdPVMPxVQdvAUhCQ/WebSFZAcIUrVbbMsxVTYQk=";
+      hash = "sha256-FtgmG94zTHptgYckbm+iXfWLskH3rMyjqpApNoc0XFM=";
       extension = "tar.gz";
     };
     configfile = ./gabe_defconfig;
